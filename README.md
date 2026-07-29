@@ -33,20 +33,6 @@ A two-stage operational transconductance amplifier (OTA) designed and simulated 
 - **Load capacitor (CL):** 2 pF
 - **Process:** TSMC 0.18µm (`tsmc018.lib`)
 
-## Simulated DC Operating Point
-
-With both inputs biased at the self-consistent operating point (unity-gain feedback for bias-point extraction):
-
-| Node | Voltage |
-|---|---|
-| V(in) | 1.2 V |
-| V(v_out) | ≈1.2 V (tracks input under DC feedback) |
-| V(n001)/V(n002) | ≈1.256 V / 1.242 V |
-| V(n003)/V(n004) | ≈1.664 V |
-| Id(M1), Id(M2) | ≈9.9 µA each |
-| Id(M5) | ≈19.9 µA |
-| Id(M6), Id(M7) | ≈148 µA (matched) |
-
 ## AC / Stability Analysis
 
 Open-loop gain and phase were extracted by biasing the inverting input (`V-`) at its self-consistent DC operating point plus an AC test signal, with the non-inverting input held at a fixed DC bias.
