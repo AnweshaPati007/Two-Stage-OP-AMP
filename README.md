@@ -1,6 +1,6 @@
 # Two-Stage Miller-Compensated OTA (TSMC 0.18µm)
 
-A two-stage operational transconductance amplifier (OTA) designed and simulated in LTspice using the TSMC 0.18µm process library. The design uses a folded/simple 5-transistor differential input stage followed by a common-source second stage, with Miller compensation for stability.
+A two-stage operational transconductance amplifier (OTA) designed and simulated in LTspice using the TSMC 0.18µm process library. The design uses a 5-transistor differential input stage followed by a common-source second stage, with Miller compensation for stability.
 
 <img width="950" height="460" alt="Screenshot 2026-07-29 144044" src="https://github.com/user-attachments/assets/3b5c4546-217a-4036-a74f-057335f59ff7" />
 
